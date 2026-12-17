@@ -1,0 +1,30 @@
+
+For reading the recorded voltage data into Python or R see the example 
+scripts in the respective subfolders: 
+
+	https://github.com/phyclopsphyclops/PhyclopsOnev3-downloads/tree/main/R
+	https://github.com/phyclopsphyclops/PhyclopsOnev3-downloads/tree/main/python
+	
+Here are some example datafiles
+
+	https://github.com/phyclopsphyclops/PhyclopsOnev3-downloads/tree/main/datafiles_example
+
+*.CSV (text format) records voltages in uVolt (microVolt) as 
+    integer values. The sampling period is 31 seconds 
+    (One sample every 31 seconds)
+
+*.DAT (binary format) records voltages in mVolt (miliVolt) 
+    as float values. The sampling time is 100 mSec (10 samples per second)
+	
+
+
+The best way to avoid confusion is to start a recording with an empty 
+SD card and to delete the *.DAT and the *.CSV file at the end of 
+a recording session.
+	
+
+If the device starts a new recording and 
+there are existing *.DAT files on the SDcard, the device 
+  will automatically _create_ a new *.DAT file.
+there is an existing *.CSV file on the SDcard, the device 
+  will automatically _append_ to the existing file.

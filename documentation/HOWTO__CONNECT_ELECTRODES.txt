@@ -1,0 +1,25 @@
+
+The device operates with two pairs of electrodes
+that are to be connected to the Analog Digital Converter (ADC) inputs 
+on the board IN0,IN1,IN2,IN3 as follows:
+
+
+Electrode :  E1pos  E1neg    E2pos    E2neg
+               |      |        |        |
+               |      |        |        |
+               v      v        v        v
+Pin:          IN0    IN1      IN2      IN3
+
+
+Each electrode pair has its own recording channel. Pair E1 corresponds 
+to channel1 and pair E2 to channel2.
+
+Each channel records the voltage *differential* between the electrodes 
+of its corresponding electrode pair as follows:
+
+ch1:    E1_Volt :=  E1pos  -  E1neg
+ch2:    E2_Volt :=  E2pos  -  E2neg
+
+The voltages E1_Volt, E2_Volt are then written to the datafiles E1E2_*.DAT  and
+PHSAMPLF.CSV.
+

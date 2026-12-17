@@ -1,0 +1,52 @@
+
+Quickstart:
+=============
+-----------------------------
+
+1) Power On by inserting at least one fully charged 18650 battery 
+    into the holder or by connecting the 5V and GND pins to a DC power 
+    source. Ensure correct polarity. The device will be damaged if 
+    the wrong polarity is used.
+	The LED will start to flash once every 5-8 seconds.
+	
+2) Insert SDcard
+    After insertion the LED will stop flashing and be permanently 
+    on or off for about 10 sec, followed by a short flicker.
+        
+3) Recording is in progress
+	The LED flashes approximately once every 15 seconds.
+	
+4) Recover data from SDcard
+	Simply remove the SDcard and copy/process the recorded data 
+	with the provided scripts:
+	
+https://github.com/phyclopsphyclops/PhyclopsOnev3-downloads/tree/main/R
+https://github.com/phyclopsphyclops/PhyclopsOnev3-downloads/tree/main/python
+		
+	
+8) Continue recording
+	Press the RESET button (blue) on the board then reinsert
+	the SDcard and the recording will continue.
+	(Files on the SDcard are *never* overwritten or deleted so data 
+	cannot be lost unless files are removed manually)
+	Note that all timestamps recorded are *relative* to the time of 
+	last power-on or time of last reset.
+		
+9) Safe shutdown
+	Remove the SDcard
+	Disconnect from power
+	
+
+
+
+Battery power:                           Max. Runtime
+==============================================================
+	2x 18650 4.2V (parallel, 4000mAh)    19 days
+	1x 18650 4.2V (2000mAh)              10 days
+	3x AA 4.5V    (series, ~2000 mAh)    tbd
+
+NOTE: There is no overdischarge protection. In order to avoid 
+      damage to the SDcard it is recommended to shutdown the 
+      device and recharge/renew batteries *before* the maximum 
+      runtime is reached.
+

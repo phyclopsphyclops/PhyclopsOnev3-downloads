@@ -1,0 +1,17 @@
+
+"phcfg.txt" is the *optional* configuration file.
+
+download:   
+https://github.com/phyclopsphyclops/PhyclopsOnev3-downloads/blob/main/sdcard_example/phcfg.txt
+
+If present on the SDcard at the time of power-on or reset it
+will be read and its content will be parsed during startup.
+
+If this file has the wrong formatting or number of parameters then
+the device will not start and remain in an idle state.
+
+See the example configuration file for detailed formatting
+requirements. 
+
+We recommend to NOT change the contents of the phcfg.txt file since
+this might result in unexpected device behaviour.

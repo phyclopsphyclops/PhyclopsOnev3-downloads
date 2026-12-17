@@ -1,0 +1,17 @@
+
+We have shipped a pre-flashed device to you, so you won't need to do 
+this, but If you feel adventurous ...
+
+
+Firmware download
+=====================
+https://github.com/phyclopsphyclops/PhyclopsOnev3-downloads/tree/main/firmware
+
+
+Firmware needs to be flashed through the 4-pin  header  (GND, SWDIO, SWCLK, 3V3)
+
+For flashing the .elf file we recommend using a BlackMagicProbe 
+	https://1bitsquared.com/products/black-magic-probe
+together with the GNU software debugger gdb.
+
+(Doing this is not for the faint of heart!)
